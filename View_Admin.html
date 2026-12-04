@@ -9462,7 +9462,7 @@ window.renderGysDashboardData = (res, requestedFilters = {}) => {
     if (totalAmountEl) totalAmountEl.textContent = Number(res.grandTotalAmount || 0).toLocaleString(undefined, {minimumFractionDigits: 2});
     if (oldCountEl) oldCountEl.textContent = Number(res.totalOld || 0).toLocaleString();
     if (newCountEl) newCountEl.textContent = Number(res.totalNew || 0).toLocaleString();
-    if (combinedCountEl) combinedCountEl.textContent = Number(res.totalCombined || 0).toLocaleString();
+    if (combinedCountEl) combinedCountEl.textContent = Number(res.totalTerm2Students ?? res.totalCombined ?? 0).toLocaleString();
 
     renderGysBorrowerComparisonCharts_(res, requestedFilters);
 
